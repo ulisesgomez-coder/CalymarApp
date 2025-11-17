@@ -1,0 +1,69 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CalymarApp.RegistroPage"
+             Title="Registro de Usuario">
+
+    <ScrollView>
+        <StackLayout Padding="30" Spacing="15" 
+                     BackgroundColor="LightSkyBlue">
+
+            <Image Source="usuariocalymar.png"
+                   HeightRequest="180"
+                   Aspect="AspectFit"
+                   Margin="5"
+                   />
+
+            <Label Text="Registro de nuevo usuario"
+                   FontSize="28"
+                   HorizontalOptions="Center"
+                   TextColor="Black"/>
+
+            <Entry x:Name="codigoEntry"
+                   Placeholder="Código de empleado"
+                   PlaceholderColor="Aqua"
+                   BackgroundColor="Black"
+                   TextColor="White"/>
+
+            <Entry x:Name="nombreEntry"
+                   Placeholder="Nombre completo"
+                   PlaceholderColor="Aqua"
+                   BackgroundColor="Black"
+                   TextColor="White"/>
+
+            <Entry x:Name="correoEntry"
+                   Placeholder="Correo electrónico"
+                   Keyboard="Email"
+                   PlaceholderColor="Aqua"
+                   BackgroundColor="Black"
+                   TextColor="White"/>
+
+            <Entry x:Name="passwordEntry"
+                   Placeholder="Contraseña"
+                   IsPassword="True"
+                   PlaceholderColor="Aqua"
+                   BackgroundColor="Black"
+                   TextColor="White"/>
+
+            <Picker x:Name="rolPicker"
+                    Title="Seleccione Puesto"
+                    TitleColor="Black"
+                    TextColor="Black"
+                    BackgroundColor="Black"
+                    >
+                    
+                <Picker.Items>
+                    <x:String>Admin</x:String>
+                    <x:String>Supervisor</x:String>
+                    <x:String>Empleado</x:String>
+                </Picker.Items>
+            </Picker>
+
+            <Button Text="Registrar"
+                    Clicked="RegistrarUsuario_Clicked"
+                    BackgroundColor="Black"
+                    TextColor="White"/>
+
+        </StackLayout>
+    </ScrollView>
+</ContentPage>
+

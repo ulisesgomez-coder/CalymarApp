@@ -1,0 +1,79 @@
+﻿<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CalymarApp.MainPage"
+             Title="CalymarApp">
+
+    <ScrollView>
+        <StackLayout Padding="30" BackgroundColor="LightSkyBlue" Spacing="15">
+
+            <Label Text="Bienvenido a Calymar"
+                   FontSize="32"
+                   HorizontalOptions="Center"
+                   TextColor="Black"
+                   Style="{StaticResource Headline}"
+                   SemanticProperties.HeadingLevel="Level1"
+                   />
+
+            <Image Source="calymarcontrolpersonal.png"
+                   HeightRequest="170"
+                   Aspect="AspectFit"
+                   Margin="5"/>
+
+            <Label Text="Control de personal y administrativos"
+                   TextColor="Black"
+                   HorizontalOptions="Center"
+                   Style="{StaticResource SubHeadline}"
+                   
+                   />
+
+            <Label Text="Acceder"
+                   FontSize="25"
+                   HorizontalOptions="Center" 
+                   TextColor="Black"
+                   />
+            
+            <Entry x:Name="codigoEntry"
+                   Placeholder="Ingrese su código de empleado"
+                   PlaceholderColor="Aqua"
+                   BackgroundColor="Black"
+                   TextColor="White"/>
+
+            <Entry x:Name="correoEntry"
+                   Placeholder="Correo"
+                   Keyboard="Email"
+                   PlaceholderColor="Aqua"
+                   BackgroundColor="Black"
+                   TextColor="White"/>
+
+            <Entry x:Name="passwordEntry"
+                   Placeholder="Contraseña"
+                   IsPassword="True"
+                   PlaceholderColor="Aqua"
+                   BackgroundColor="Black"
+                   TextColor="White"/>
+
+            <Button Text="Registrar Entrada"
+                    Clicked="RegistrarEntrada_Clicked"
+                    BackgroundColor="Black"
+                    TextColor="White"/>
+
+            <Button Text="Registrar Salida"
+                    Clicked="RegistrarSalida_Clicked"
+                    BackgroundColor="Black"
+                    TextColor="White"/>
+
+            <Button Text="Nuevo Usuario"
+                    Clicked="Registrar_Clicked"
+                    BackgroundColor="Black"
+                    TextColor="White"
+                    HorizontalOptions="End"/>
+
+            <Button Text="Eliminar Usuario"
+                    Clicked="EliminarUsuario_Clicked"
+                    BackgroundColor="Black"
+                    TextColor="White"
+                    HorizontalOptions="End"/>
+
+        </StackLayout>
+    </ScrollView>
+</ContentPage>
